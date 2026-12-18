@@ -1,4 +1,4 @@
-# Bacterial data explorer
+# CultureScope
 
 > **Source code release planned** — This repository currently contains documentation only. I built this working prototype at CAMaCS, University of Warwick. Subject to university permission, I plan to share the application code with a synthetic example that keeps the original research data private.
 
